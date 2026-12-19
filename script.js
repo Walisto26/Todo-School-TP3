@@ -20,8 +20,7 @@ const list = document.getElementById("todo-list");
 const counter = document.getElementById("counter");
 const clearBtn = document.getElementById("clear-completed");
 // Vérification rapide : décommente pour t'assurer qu'aucun n'est null.
-// console.log(form, input, errorMessage, list, counter, clearBtn);
-
+//console.log(form, input, errorMessage, list, counter, clearBtn);
 
 // ---------- Étape 2 : Fonctions de validation (FOURNI – exemple) ----------
 // Elles montrent comment modifier un texte, l'attribut `hidden` et une classe CSS.
